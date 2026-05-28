@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LuNote — Gizlilik Politikası</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0D1B2A;
+    --gold: #C9A84C;
+    --gold-light: #E8C96A;
+    --cream: #F8F4EC;
+    --text: #1a1a2e;
+    --muted: #6b7280;
+    --border: rgba(201,168,76,0.2);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.8;
+  }
+
+  /* Header */
+  header {
+    background: var(--navy);
+    padding: 60px 40px 50px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(ellipse at center, rgba(201,168,76,0.08) 0%, transparent 60%);
+  }
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .logo-icon {
+    width: 48px; height: 48px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px;
+  }
+  .logo-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: white;
+  }
+  .logo-text span { color: var(--gold-light); }
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 5vw, 42px);
+    color: white;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  header p {
+    color: rgba(255,255,255,0.5);
+    font-size: 14px;
+    font-weight: 300;
+  }
+  .gold-line {
+    width: 60px; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 20px auto;
+  }
+
+  /* Main */
+  main {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 60px 24px 80px;
+  }
+
+  .intro-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 48px;
+    border-left: 4px solid var(--gold);
+  }
+  .intro-card p { color: var(--muted); font-size: 15px; }
+
+  section {
+    margin-bottom: 48px;
+  }
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .section-num {
+    width: 36px; height: 36px;
+    background: var(--navy);
+    color: var(--gold-light);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--navy);
+    font-weight: 600;
+  }
+  p { color: #374151; font-size: 15px; margin-bottom: 14px; }
+  ul {
+    list-style: none;
+    margin: 12px 0 16px;
+  }
+  ul li {
+    padding: 8px 0 8px 28px;
+    position: relative;
+    color: #374151;
+    font-size: 15px;
+    border-bottom: 1px solid rgba(0,0,0,0.04);
+  }
+  ul li::before {
+    content: '◆';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-size: 8px;
+    top: 14px;
+  }
+
+  .highlight-box {
+    background: rgba(201,168,76,0.06);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 16px 0;
+  }
+  .highlight-box p { margin: 0; color: var(--navy); font-weight: 500; }
+
+  .contact-card {
+    background: var(--navy);
+    border-radius: 16px;
+    padding: 36px;
+    text-align: center;
+    margin-top: 48px;
+  }
+  .contact-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: white;
+    font-size: 22px;
+    margin-bottom: 12px;
+  }
+  .contact-card p { color: rgba(255,255,255,0.6); margin-bottom: 20px; }
+  .email-link {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--navy);
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+  }
+
+  footer {
+    text-align: center;
+    padding: 32px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  @media (max-width: 600px) {
+    header { padding: 40px 20px; }
+    main { padding: 40px 16px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">📔</div>
+    <div class="logo-text">Lu<span>Note</span></div>
+  </div>
+  <h1>Gizlilik Politikası</h1>
+  <div class="gold-line"></div>
+  <p>Son güncelleme: Mayıs 2026</p>
+</header>
+
+<main>
+  <div class="intro-card">
+    <p>LuNote olarak gizliliğinize önem veriyoruz. Bu politika, LuNote uygulamasını kullandığınızda hangi bilgilerin toplandığını, nasıl kullanıldığını ve korunduğunu açıklamaktadır.</p>
+  </div>
+
+  <section>
+    <div class="section-header">
+      <div class="section-num">1</div>
+      <h2>Toplanan Bilgiler</h2>
+    </div>
+    <p>LuNote, uygulamanın temel işlevselliğini sağlamak için aşağıdaki bilgileri toplar:</p>
+    <ul>
+      <li>Hesap bilgileri: E-posta adresi, ad soyad (kayıt sırasında girdiğiniz)</li>
+      <li>Uygulama içeriği: Notlar, klasörler, takvim etkinlikleri (yalnızca cihazınızda veya iCloud'unuzda saklanır)</li>
+      <li>Kullanım verileri: Uygulama performansı ve hata raporları (anonim)</li>
+      <li>Konum: Hava durumu özelliği için şehir adı (yalnızca sizin belirlediğiniz)</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-header">
+      <div class="section-num">2</div>
+      <h2>Bilgilerin Kullanımı</h2>
+    </div>
+    <p>Topladığımız bilgileri şu amaçlarla kullanıyoruz:</p>
+    <ul>
+      <li>Hesabınızı oluşturmak ve yönetmek</li>
+      <li>Uygulama özelliklerini sunmak ve geliştirmek</li>
+      <li>Teknik destek sağlamak</li>
+      <li>Güvenlik ve sahtekarlık önlemleri almak</li>
+    </ul>
+    <div class="highlight-box">
+      <p>🔒 Notlarınız ve kişisel içerikleriniz hiçbir zaman üçüncü taraflarla paylaşılmaz veya reklam amacıyla kullanılmaz.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-header">
+      <div class="section-num">3</div>
+      <h2>Veri Güvenliği</h2>
+    </div>
+    <p>Verilerinizin güvenliği bizim için önceliktir:</p>
+    <ul>
+      <li>Tüm veriler SSL/TLS şifrelemesi ile iletilir</li>
+      <li>Şifreler bcrypt algoritmasıyla hashlenerek saklanır — düz metin olarak hiçbir zaman tutulmaz</li>
+      <li>Supabase altyapısı GDPR ve SOC 2 standartlarına uygundur</li>
+      <li>Cihazınızdaki veriler iCloud güvenliği ile korunur</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-header">
+      <div class="section-num">4</div>
+      <h2>Üçüncü Taraf Hizmetler</h2>
+    </div>
+    <p>LuNote aşağıdaki üçüncü taraf hizmetleri kullanır:</p>
+    <ul>
+      <li><strong>Supabase</strong> — Kimlik doğrulama ve bulut depolama</li>
+      <li><strong>OpenWeatherMap</strong> — Hava durumu bilgisi (yalnızca şehir adı gönderilir)</li>
+      <li><strong>OpenAI</strong> — PDF özet özelliği (yalnızca belge başlığı gönderilir)</li>
+      <li><strong>Apple CloudKit</strong> — iCloud senkronizasyonu</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-header">
+      <div class="section-num">5</div>
+      <h2>Veri Saklama ve Silme</h2>
+    </div>
+    <p>Hesabınızı sildiğinizde tüm kişisel verileriniz 30 gün içinde kalıcı olarak silinir. Çöp kutusundaki öğeler 7 gün içinde otomatik olarak temizlenir.</p>
+    <div class="highlight-box">
+      <p>📧 Verilerinizin silinmesini talep etmek için serhatgulsu@gmail.com adresine yazabilirsiniz.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-header">
+      <div class="section-num">6</div>
+      <h2>Çocukların Gizliliği</h2>
+    </div>
+    <p>LuNote 13 yaşın altındaki çocuklara yönelik değildir. 13 yaş altı kullanıcılardan bilerek veri toplamıyoruz. Bu konuda endişeniz varsa lütfen bizimle iletişime geçin.</p>
+  </section>
+
+  <section>
+    <div class="section-header">
+      <div class="section-num">7</div>
+      <h2>Politika Değişiklikleri</h2>
+    </div>
+    <p>Bu gizlilik politikasını zaman zaman güncelleyebiliriz. Önemli değişiklikler olduğunda uygulama içi bildirim veya e-posta ile bilgilendiririz.</p>
+  </section>
+
+  <div class="contact-card">
+    <h3>Sorularınız mı var?</h3>
+    <p>Gizlilik politikamız hakkında herhangi bir sorunuz için bize ulaşın.</p>
+    <a href="mailto:serhatgulsu@gmail.com" class="email-link">serhatgulsu@gmail.com</a>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 LuNote · Tüm hakları saklıdır</p>
+  <p style="margin-top: 6px">Bu politika Türkçe hazırlanmıştır. Anlaşmazlık durumunda Türkçe metin geçerlidir.</p>
+</footer>
+
+</body>
+</html>
